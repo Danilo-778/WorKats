@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class cameraseguir : MonoBehaviour
+public class CameraSeguir : MonoBehaviour
 {
     public Transform alvo; // Aqui vai o objeto do gato
     public float suavizacao = 5f; // Velocidade com que a câmera acompanha
