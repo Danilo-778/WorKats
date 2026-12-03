@@ -4,16 +4,17 @@ public class EquipamentoVisual : MonoBehaviour
 {
     private Animator animator;
 
-    void Start()
+    void Awake()
     {
         animator = GetComponent<Animator>();
     }
 
-    public void EquiparConjunto(AnimatorOverrideController novoVisual)
+    public void EquiparConjunto(AnimatorOverrideController novoConjunto)
     {
-        if (novoVisual != null)
+        if (animator != null && novoConjunto != null)
         {
-            animator.runtimeAnimatorController = novoVisual;
+            animator.runtimeAnimatorController = novoConjunto;
+            animator.Play("idlegato", 0, 0f);
         }
     }
 }
